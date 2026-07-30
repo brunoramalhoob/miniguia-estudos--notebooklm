@@ -1,7 +1,7 @@
 # 📊 Miniguia de Estudos: Estatística Aplicada — Construído com NotebookLM
 
 > Projeto desenvolvido para o desafio de projeto da **DIO**: "Aprendizagem Ativa com IA — Caderno Temático no NotebookLM".
-> Autor: *[seu nome aqui]*
+> Autor: *Bruno Ramalho*
 
 ---
 
